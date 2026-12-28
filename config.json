@@ -1,20 +1,48 @@
 {
-  "min_height": 720,
+  "min_height": 480,
   "min_channels": 10,
   "skip_channels": [
-    "ZeeBangla.in", "ZeeBanglaCinema.in", "ZeeBanglaSonar.in", "StarJalsha.in", "JalshaMovies.in",
-    "ColorsBangla.in", "ColorsBanglaCinema.in", "SonyAath.in", "SunBangla.in", "StarSportsBangla.in",
-    "TSports.bd", "DDSports.in", "DiscoveryChannel.in", "Travelxp.in",
-    "JTBSClassic.in", "GlobeTV.in", "M3UWorld4K.bd"
+    "ZeeBangla.in",
+    "ZeeBanglaCinema.in",
+    "ZeeBanglaSonar.in",
+    "StarJalsha.in",
+    "JalshaMovies.in",
+    "ColorsBangla.in",
+    "ColorsBanglaCinema.in",
+    "SonyAath.in",
+    "SunBangla.in",
+    "StarSportsBangla.in",
+    "TSports.bd",
+    "DDSports.in",
+    "DiscoveryChannel.in",
+    "Travelxp.in",
+    "JTBSClassic.in",
+    "GlobeTV.in",
+    "M3UWorld4K.bd"
   ],
-  "also_include": ["Spondon.in", "GreenGoldTV.in", "NationNews.in", "RongeenTV.in", "KTVBangla.in"],
+  "also_include": [
+    "Spondon.in",
+    "GreenGoldTV.in",
+    "NationNews.in",
+    "RongeenTV.in",
+    "KTVBangla.in",
+    "CineJomjomat.in"
+  ],
   "blocked_hosts": [
-    "tangotv.in", "pishow.tv", "smartplaytv.in", "ektv.in", "workers.dev", "githubusercontent.com",
-    "duckdns.org", "dpdns.org", "chowdhury-shaheb.com", "bbaria.net", "tplay.live", "gpcdn.net",
+    "tangotv.in",
+    "smartplaytv.in",
+    "ektv.in",
+    "workers.dev",
+    "githubusercontent.com",
+    "duckdns.org",
+    "dpdns.org",
+    "chowdhury-shaheb.com",
+    "bbaria.net",
+    "tplay.live",
+    "gpcdn.net",
     "da86m1sqpm3o0.cloudfront.net"
   ],
   "checked_from_bangladesh": [
-    "https://boishakhi.sonarbanglatv.com/boishakhi/boishakhitv/index.m3u8",
     "https://stream.shariarsuvo.com/hls5/rajdhanicable.m3u8"
   ]
 }

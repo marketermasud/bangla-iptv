@@ -1,0 +1,10 @@
+[
+  {"channel": "BTVNational.bd", "height": 720, "url": "https://streams.btvlive.gov.bd/live/4489113a-d94e-4502-924f-c6bedfd3a941/BD/355ba051-9a60-48aa-adcf-5a6c64da8c5c/index.m3u8"},
+  {"channel": "BTVNews.bd", "height": 720, "url": "https://streams.btvlive.gov.bd/live/4489113a-d94e-4502-924f-c6bedfd3a941/BD/d96eb7f4-83c2-4472-9597-3568390a8ebf/index.m3u8"},
+  {"channel": "BTVChattogram.bd", "height": 720, "url": "https://streams.btvlive.gov.bd/live/4489113a-d94e-4502-924f-c6bedfd3a941/BD/a707f2dc-9704-413a-a67c-17c64a77c350/index.m3u8"},
+  {"channel": "SangsadTV.bd", "height": 720, "url": "https://streams.btvlive.gov.bd/live/4489113a-d94e-4502-924f-c6bedfd3a941/BD/9ee3b4f9-fd0a-47c5-a135-2575c5691613/index.m3u8"},
+  {"channel": "DeeptoTV.bd", "height": 720, "url": "https://byphdgllyk.gpcdn.net/hls/deeptotv/index.m3u8"},
+  {"channel": "MaasrangaTV.bd", "height": 720, "url": "https://mtv.sunplex.live/MAASRANGA/index.m3u8"},
+  {"channel": "EkusheyTV.bd", "height": 480, "url": "https://ekusheyserver.com/etvlivesn.m3u8"},
+  {"channel": "BoishakhiTV.bd", "height": 720, "url": "https://boishakhi.sonarbanglatv.com/boishakhi/boishakhitv/index.m3u8"}
+]

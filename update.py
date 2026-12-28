@@ -11,6 +11,10 @@ API = "https://iptv-org.github.io/api/"
 ROOT = Path(__file__).parent
 CFG = json.loads((ROOT / "config.json").read_text(encoding="utf-8"))
 MIN_H = CFG["min_height"]
+NAMES = json.loads((ROOT / "channels_bn.json").read_text(encoding="utf-8"))
+OFFICIAL = json.loads((ROOT / "official.json").read_text(encoding="utf-8"))
+GROUPS = {"BD": "🇧🇩 বাংলাদেশ", "IN": "🇮🇳 ভারতীয় বাংলা"}
+BN_DIGITS = str.maketrans("0123456789", "০১২৩৪৫৬৭৮৯")
 UA = "Mozilla/5.0 (Linux; Android 13) AppleWebKit/537.36 Chrome/130 Safari/537.36"
 
 
@@ -69,39 +73,54 @@ def main():
         if c.get("is_nsfw") or c.get("closed") or cid in skip:
             continue
         if c["country"] == "BD":
-            wanted[cid] = "Bangladesh"
+            wanted[cid] = GROUPS["BD"]
         elif c["country"] == "IN" and (cid in ben or cid in CFG["also_include"]):
-            wanted[cid] = "Indian Bangla"
+            wanted[cid] = GROUPS["IN"]
 
     cand = [s for s in streams if s.get("channel") in wanted and s["url"].startswith("http")
             and not s.get("user_agent") and not s.get("referrer") and not host_blocked(s["url"])]
+    # Streams published on the broadcasters' own websites are always kept.
+    trusted = {o["url"]: o["height"] for o in OFFICIAL}
+    cand = [s for s in cand if s["url"] not in trusted]
+    cand += [{"channel": o["channel"], "url": o["url"], "quality": f'{o["height"]}p'}
+             for o in OFFICIAL if o["channel"] in wanted]
     with ThreadPoolExecutor(8) as ex:
         heights = list(ex.map(lambda s: probe(s["url"]), cand))
 
     keep = set(CFG["checked_from_bangladesh"])
-    best = {}
+    best, report = {}, []
     for s, h in zip(cand, heights):
         note = "ok"
-        if not h and s["url"] in keep:  # opens in Bangladesh but not from GitHub's servers
+        if not h and (s["url"] in keep or s["url"] in trusted):  # opens in Bangladesh but not from GitHub's servers
             h, note = label_height(s["quality"]), "kept"
-        print(f"{s['channel']:28}{h:5} {note:5}{urlparse(s['url']).hostname}")
+        report.append(f"{s['channel']:28}{h:5} {note:5}{urlparse(s['url']).hostname}")
+        print(report[-1])
         if h < MIN_H:
             continue
-        rank = (note == "ok", s["url"].startswith("https"), h)
+        rank = (s["url"] in trusted, note == "ok", s["url"].startswith("https"), h)
         if s["channel"] not in best or rank > best[s["channel"]][0]:
             best[s["channel"]] = (rank, h, s["url"])
 
     if len(best) < CFG["min_channels"]:
         sys.exit(f"only {len(best)} channels found; keeping the old playlist")
 
+    def name(cid):
+        if cid in NAMES:
+            return NAMES[cid]
+        bn = [a for a in channels[cid].get("alt_names", []) if re.search("[\u0980-\u09ff]", a)]
+        return bn[0] if bn else channels[cid]["name"]
+
+    # Unicode order of Bangla letters is the alphabetical order: অ আ ই ... ক খ গ ...
+    order = sorted(best, key=lambda c: (wanted[c] != GROUPS["BD"], name(c)))
     lines = ["#EXTM3U", "# Updated " + time.strftime("%Y-%m-%d %H:%M UTC", time.gmtime())]
-    order = {"Indian Bangla": 0, "Bangladesh": 1}
-    for cid in sorted(best, key=lambda c: (order[wanted[c]], channels[c]["name"].lower())):
+    for n, cid in enumerate(order, 1):
         _, h, url = best[cid]
-        lines.append(f'#EXTINF:-1 tvg-id="{cid}" tvg-logo="{logos.get(cid, "")}" '
-                     f'group-title="{wanted[cid]}",{channels[cid]["name"]}')
+        no = f"{n:02d}".translate(BN_DIGITS)
+        lines.append(f'#EXTINF:-1 tvg-id="{cid}" tvg-chno="{n}" tvg-logo="{logos.get(cid, "")}" '
+                     f'group-title="{wanted[cid]}",{no}. {name(cid)}')
         lines.append(url)
     (ROOT / "bangla.m3u").write_text("\n".join(lines) + "\n", encoding="utf-8")
+    (ROOT / "report.txt").write_text("\n".join(sorted(report)) + "\n", encoding="utf-8")
     print(len(best), "channels written")
 
 

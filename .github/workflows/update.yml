@@ -4,7 +4,7 @@ on:
     - cron: "23 */6 * * *"
   workflow_dispatch:
   push:
-    paths: [update.py, config.json, .github/workflows/update.yml]
+    paths: [update.py, config.json, channels_bn.json, official.json, .github/workflows/update.yml]
 permissions:
   contents: write
 concurrency: update
@@ -19,6 +19,6 @@ jobs:
       - run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add bangla.m3u
+          git add bangla.m3u report.txt
           git diff --cached --quiet || git commit -m "Update playlist"
           git pull --rebase && git push
