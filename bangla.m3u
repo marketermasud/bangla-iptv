@@ -1,5 +1,5 @@
 #EXTM3U
-# Updated 2026-12-29 02:01 UTC
+# Updated 2026-12-29 15:17 UTC
 #EXTINF:-1 tvg-id="RTV.bd" tvg-chno="1" tvg-logo="https://i.imgur.com/yu8ugqt.png" group-title="🇧🇩 বাংলাদেশ",০১. আরটিভি
 https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/rtv-sg.stream/index.m3u8
 #EXTINF:-1 tvg-id="EkusheyTV.bd" tvg-chno="2" tvg-logo="https://i.imgur.com/lRpkGHj.png" group-title="🇧🇩 বাংলাদেশ",০২. একুশে টিভি
@@ -40,8 +40,8 @@ https://stream.ottlive.co.in/rplusgold/index.m3u8
 https://stream.ottlive.co.in/ubangla/index.m3u8
 #EXTINF:-1 tvg-id="AKDCalcuttaNews.in" tvg-chno="20" tvg-logo="https://dtil.tmsimg.com/assets/GNLZZGG002EF87T.png?lock=720x540" group-title="🇮🇳 ভারতীয় বাংলা",২০. একেডি ক্যালকাটা নিউজ
 https://live.legitpro.co.in/cnnnews/index.m3u8
-#EXTINF:-1 tvg-id="Enterr10Bangla.in" tvg-chno="21" tvg-logo="https://dtil.tmsimg.com/assets/s143018_ld_h15_aa.png?lock=720x540" group-title="🇮🇳 ভারতীয় বাংলা",২১. এন্টার টেন বাংলা
-https://live-bangla.akamaized.net/liveabr/playlist.m3u8
+#EXTINF:-1 tvg-id="AkhonKolkata.in" tvg-chno="21" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/ekhonkolkata.png" group-title="🇮🇳 ভারতীয় বাংলা",২১. এখন কলকাতা
+https://server.playontv.in/ekhonkolkata/ekhonkolkata/index.m3u8
 #EXTINF:-1 tvg-id="ABPAnanda.in" tvg-chno="22" tvg-logo="https://dtil.tmsimg.com/assets/s142518_ld_h15_aa.png?lock=720x540" group-title="🇮🇳 ভারতীয় বাংলা",২২. এবিপি আনন্দ
 https://d2l4ar6y3mrs4k.cloudfront.net/live-streaming/ananda-livetv/master.m3u8
 #EXTINF:-1 tvg-id="OnkarNews.in" tvg-chno="23" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/onkarnews.png" group-title="🇮🇳 ভারতীয় বাংলা",২৩. ওঙ্কার নিউজ
