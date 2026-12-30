@@ -1,5 +1,5 @@
 #EXTM3U
-# Updated 2026-12-30 06:57 UTC
+# Updated 2026-12-30 23:45 UTC
 #EXTINF:-1 tvg-id="RTV.bd" tvg-chno="1" tvg-logo="https://i.imgur.com/yu8ugqt.png" group-title="🇧🇩 বাংলাদেশ",০১. আরটিভি
 https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/rtv-sg.stream/index.m3u8
 #EXTINF:-1 tvg-id="EkusheyTV.bd" tvg-chno="2" tvg-logo="https://i.imgur.com/lRpkGHj.png" group-title="🇧🇩 বাংলাদেশ",০২. একুশে টিভি
@@ -16,32 +16,32 @@ https://streams.btvlive.gov.bd/live/4489113a-d94e-4502-924f-c6bedfd3a941/BD/d96e
 https://boishakhi.sonarbanglatv.com/boishakhi/boishakhitv/index.m3u8
 #EXTINF:-1 tvg-id="MaasrangaTV.bd" tvg-chno="8" tvg-logo="https://i.imgur.com/uVZJMed.png" group-title="🇧🇩 বাংলাদেশ",০৮. মাছরাঙা টিভি
 https://mtv.sunplex.live/MAASRANGA/index.m3u8
-#EXTINF:-1 tvg-id="MadaniChannelBangla.bd" tvg-chno="9" tvg-logo="https://i.imgur.com/vIJTVia.png" group-title="🇧🇩 বাংলাদেশ",০৯. মাদানী চ্যানেল বাংলা
+#EXTINF:-1 tvg-id="MatribhumiTV.bd" tvg-chno="9" tvg-logo="https://www.jagobd.com/wp-content/uploads/2024/10/matribhumi.jpg" group-title="🇧🇩 বাংলাদেশ",০৯. মাতৃভূমি টিভি
+http://live.playmax.live/matribhumi/index.m3u8
+#EXTINF:-1 tvg-id="MadaniChannelBangla.bd" tvg-chno="10" tvg-logo="https://i.imgur.com/vIJTVia.png" group-title="🇧🇩 বাংলাদেশ",১০. মাদানী চ্যানেল বাংলা
 https://streaming.madanichannel.tv/static/streaming-playlists/hls/d3e49b76-ac06-4689-a641-9200445b647f/master.m3u8
-#EXTINF:-1 tvg-id="MovieBangla.bd" tvg-chno="10" tvg-logo="https://www.jagobd.com/wp-content/uploads/2016/02/moviebangla.jpg?x50681" group-title="🇧🇩 বাংলাদেশ",১০. মুভি বাংলা
+#EXTINF:-1 tvg-id="MovieBangla.bd" tvg-chno="11" tvg-logo="https://www.jagobd.com/wp-content/uploads/2016/02/moviebangla.jpg?x50681" group-title="🇧🇩 বাংলাদেশ",১১. মুভি বাংলা
 http://alvetv.com/moviebanglatv/8080/index.m3u8
-#EXTINF:-1 tvg-id="RajdhaniTV.bd" tvg-chno="11" tvg-logo="https://i.imgur.com/MBm2gPz.jpeg" group-title="🇧🇩 বাংলাদেশ",১১. রাজধানী টিভি
+#EXTINF:-1 tvg-id="RajdhaniTV.bd" tvg-chno="12" tvg-logo="https://i.imgur.com/MBm2gPz.jpeg" group-title="🇧🇩 বাংলাদেশ",১২. রাজধানী টিভি
 https://stream.shariarsuvo.com/hls5/rajdhanicable.m3u8
-#EXTINF:-1 tvg-id="RupashiBanglaTV.bd" tvg-chno="12" tvg-logo="https://i.imgur.com/9idHs20.png" group-title="🇧🇩 বাংলাদেশ",১২. রূপসী বাংলা টিভি
+#EXTINF:-1 tvg-id="RupashiBanglaTV.bd" tvg-chno="13" tvg-logo="https://i.imgur.com/9idHs20.png" group-title="🇧🇩 বাংলাদেশ",১৩. রূপসী বাংলা টিভি
 https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/ruposhibangla.stream/playlist.m3u8
-#EXTINF:-1 tvg-id="SangsadTV.bd" tvg-chno="13" tvg-logo="https://i.imgur.com/jkouxLg.png" group-title="🇧🇩 বাংলাদেশ",১৩. সংসদ টিভি
+#EXTINF:-1 tvg-id="SangsadTV.bd" tvg-chno="14" tvg-logo="https://i.imgur.com/jkouxLg.png" group-title="🇧🇩 বাংলাদেশ",১৪. সংসদ টিভি
 https://streams.btvlive.gov.bd/live/4489113a-d94e-4502-924f-c6bedfd3a941/BD/9ee3b4f9-fd0a-47c5-a135-2575c5691613/index.m3u8
-#EXTINF:-1 tvg-id="OrangeBanglaTV.in" tvg-chno="14" tvg-logo="https://i.imgur.com/wjSaHj5.png" group-title="🇮🇳 ভারতীয় বাংলা",১৪. অরেঞ্জ বাংলা টিভি
+#EXTINF:-1 tvg-id="OrangeBanglaTV.in" tvg-chno="15" tvg-logo="https://i.imgur.com/wjSaHj5.png" group-title="🇮🇳 ভারতীয় বাংলা",১৫. অরেঞ্জ বাংলা টিভি
 https://cdn.pishow.tv/ott/live/1499/master.m3u8
-#EXTINF:-1 tvg-id="AakaashAath.in" tvg-chno="15" tvg-logo="https://dtil.tmsimg.com/assets/s142510_ld_h15_ab.png?lock=720x540" group-title="🇮🇳 ভারতীয় বাংলা",১৫. আকাশ আট
+#EXTINF:-1 tvg-id="AakaashAath.in" tvg-chno="16" tvg-logo="https://dtil.tmsimg.com/assets/s142510_ld_h15_ab.png?lock=720x540" group-title="🇮🇳 ভারতীয় বাংলা",১৬. আকাশ আট
 https://cdn.pishow.tv/ott/live/969/master.m3u8
-#EXTINF:-1 tvg-id="AnandaBarta.in" tvg-chno="16" tvg-logo="https://i.imgur.com/yWo4RaV.jpeg" group-title="🇮🇳 ভারতীয় বাংলা",১৬. আনন্দ বার্তা
+#EXTINF:-1 tvg-id="AnandaBarta.in" tvg-chno="17" tvg-logo="https://i.imgur.com/yWo4RaV.jpeg" group-title="🇮🇳 ভারতীয় বাংলা",১৭. আনন্দ বার্তা
 https://account19.livebox.co.in/Anandabarta2hls/live.m3u8
-#EXTINF:-1 tvg-id="RPlus.in" tvg-chno="17" tvg-logo="https://i.imgur.com/XUnWcZF.png" group-title="🇮🇳 ভারতীয় বাংলা",১৭. আর প্লাস
+#EXTINF:-1 tvg-id="RPlus.in" tvg-chno="18" tvg-logo="https://i.imgur.com/XUnWcZF.png" group-title="🇮🇳 ভারতীয় বাংলা",১৮. আর প্লাস
 https://vglivessai.akamaized.net/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/e5dcc9dc-3a33-4b19-a361-5a5b3aa022f7/index.m3u8
-#EXTINF:-1 tvg-id="RPlusGold.in" tvg-chno="18" tvg-logo="https://i.imgur.com/dpI7XPC.png" group-title="🇮🇳 ভারতীয় বাংলা",১৮. আর প্লাস গোল্ড
-https://vglivessai.akamaized.net/ptnr-lg/title-Rplus_Gold/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/33172241-82f7-4c91-8ae8-4754309b66a0/index.m3u8
-#EXTINF:-1 tvg-id="UBangla.in" tvg-chno="19" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/U_Bangla.png" group-title="🇮🇳 ভারতীয় বাংলা",১৯. ইউ বাংলা
+#EXTINF:-1 tvg-id="RPlusGold.in" tvg-chno="19" tvg-logo="https://i.imgur.com/dpI7XPC.png" group-title="🇮🇳 ভারতীয় বাংলা",১৯. আর প্লাস গোল্ড
+https://stream.ottlive.co.in/rplusgold/index.m3u8
+#EXTINF:-1 tvg-id="UBangla.in" tvg-chno="20" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/U_Bangla.png" group-title="🇮🇳 ভারতীয় বাংলা",২০. ইউ বাংলা
 https://stream.ottlive.co.in/ubangla/index.m3u8
-#EXTINF:-1 tvg-id="AKDCalcuttaNews.in" tvg-chno="20" tvg-logo="https://dtil.tmsimg.com/assets/GNLZZGG002EF87T.png?lock=720x540" group-title="🇮🇳 ভারতীয় বাংলা",২০. একেডি ক্যালকাটা নিউজ
+#EXTINF:-1 tvg-id="AKDCalcuttaNews.in" tvg-chno="21" tvg-logo="https://dtil.tmsimg.com/assets/GNLZZGG002EF87T.png?lock=720x540" group-title="🇮🇳 ভারতীয় বাংলা",২১. একেডি ক্যালকাটা নিউজ
 https://live.legitpro.co.in/cnnnews/index.m3u8
-#EXTINF:-1 tvg-id="AkhonKolkata.in" tvg-chno="21" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/ekhonkolkata.png" group-title="🇮🇳 ভারতীয় বাংলা",২১. এখন কলকাতা
-https://server.playontv.in/ekhonkolkata/ekhonkolkata/index.m3u8
 #EXTINF:-1 tvg-id="Enterr10Bangla.in" tvg-chno="22" tvg-logo="https://dtil.tmsimg.com/assets/s143018_ld_h15_aa.png?lock=720x540" group-title="🇮🇳 ভারতীয় বাংলা",২২. এন্টার টেন বাংলা
 https://live-bangla.akamaized.net/liveabr/playlist.m3u8
 #EXTINF:-1 tvg-id="ABPAnanda.in" tvg-chno="23" tvg-logo="https://dtil.tmsimg.com/assets/s142518_ld_h15_aa.png?lock=720x540" group-title="🇮🇳 ভারতীয় বাংলা",২৩. এবিপি আনন্দ
@@ -96,15 +96,17 @@ https://server.thelegitpro.in/rongeentv/rongeentv/index.m3u8
 https://server.playontv.in/raatdinbangla/index.m3u8
 #EXTINF:-1 tvg-id="RepublicBangla.in" tvg-chno="48" tvg-logo="https://dtil.tmsimg.com/assets/s143697_ld_h15_aa.png?lock=720x540" group-title="🇮🇳 ভারতীয় বাংলা",৪৮. রিপাবলিক বাংলা
 https://cdn.pishow.tv/ott/live/270/master.m3u8
-#EXTINF:-1 tvg-id="SangeetBangla.in" tvg-chno="49" tvg-logo="https://dtil.tmsimg.com/assets/GNLZZGG00211H7T.png?lock=720x540" group-title="🇮🇳 ভারতীয় বাংলা",৪৯. সঙ্গীত বাংলা
+#EXTINF:-1 tvg-id="RupasiBangla.in" tvg-chno="49" tvg-logo="https://dtil.tmsimg.com/assets/s143733_ld_h15_aa.png?lock=720x540" group-title="🇮🇳 ভারতীয় বাংলা",৪৯. রূপসী বাংলা
+https://cdn.pishow.tv/ott/live/1039/master.m3u8
+#EXTINF:-1 tvg-id="SangeetBangla.in" tvg-chno="50" tvg-logo="https://dtil.tmsimg.com/assets/GNLZZGG00211H7T.png?lock=720x540" group-title="🇮🇳 ভারতীয় বাংলা",৫০. সঙ্গীত বাংলা
 https://cdn.pishow.tv/ott/live/1143/master.m3u8
-#EXTINF:-1 tvg-id="CTVNAKDPlus.in" tvg-chno="50" tvg-logo="https://dtil.tmsimg.com/assets/s142754_ld_h15_aa.png?lock=720x540" group-title="🇮🇳 ভারতীয় বাংলা",৫০. সিটিভিএন একেডি প্লাস
+#EXTINF:-1 tvg-id="CTVNAKDPlus.in" tvg-chno="51" tvg-logo="https://dtil.tmsimg.com/assets/s142754_ld_h15_aa.png?lock=720x540" group-title="🇮🇳 ভারতীয় বাংলা",৫১. সিটিভিএন একেডি প্লাস
 https://live.legitpro.co.in/ctvnakdplus/index.m3u8
-#EXTINF:-1 tvg-id="SristiTV.in" tvg-chno="51" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Sristi_TV.png" group-title="🇮🇳 ভারতীয় বাংলা",৫১. সৃষ্টি টিভি
+#EXTINF:-1 tvg-id="SristiTV.in" tvg-chno="52" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Sristi_TV.png" group-title="🇮🇳 ভারতীয় বাংলা",৫২. সৃষ্টি টিভি
 https://stream.ottlive.co.in/sristitv/index.m3u8
-#EXTINF:-1 tvg-id="Spondon.in" tvg-chno="52" tvg-logo="https://www.spondontv.com/wp-content/uploads/2025/10/cropped-SPONDON_Blue-Violet_1-copy-300x100.png" group-title="🇮🇳 ভারতীয় বাংলা",৫২. স্পন্দন
+#EXTINF:-1 tvg-id="Spondon.in" tvg-chno="53" tvg-logo="https://www.spondontv.com/wp-content/uploads/2025/10/cropped-SPONDON_Blue-Violet_1-copy-300x100.png" group-title="🇮🇳 ভারতীয় বাংলা",৫৩. স্পন্দন
 https://indianews-yupptv.vgcdn.net/vglive-sk-926943/index.m3u8
-#EXTINF:-1 tvg-id="HighNews.in" tvg-chno="53" tvg-logo="https://pbs.twimg.com/profile_images/1104268476858937351/USUT4ykS_400x400.png" group-title="🇮🇳 ভারতীয় বাংলা",৫৩. হাই নিউজ
+#EXTINF:-1 tvg-id="HighNews.in" tvg-chno="54" tvg-logo="https://pbs.twimg.com/profile_images/1104268476858937351/USUT4ykS_400x400.png" group-title="🇮🇳 ভারতীয় বাংলা",৫৪. হাই নিউজ
 https://highmedia.livebox.co.in/HIGHNEWShls/LIVE.m3u8
-#EXTINF:-1 tvg-id="HeadlinesTripura.in" tvg-chno="54" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Headlines_Tripura.png" group-title="🇮🇳 ভারতীয় বাংলা",৫৪. হেডলাইনস ত্রিপুরা
+#EXTINF:-1 tvg-id="HeadlinesTripura.in" tvg-chno="55" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Headlines_Tripura.png" group-title="🇮🇳 ভারতীয় বাংলা",৫৫. হেডলাইনস ত্রিপুরা
 https://distro.ottlive.co.in/headlinestripura/headlinestripura/index.m3u8
