@@ -4,7 +4,7 @@ AKDCalcuttaNews.in           1080 ok   live.legitpro.co.in
 ATNBangla.bd                    0 ok   tvsen5.aynaott.com
 ATNMusic.bd                     0 ok   app.ncare.live
 AakaashAath.in                576 ok   cdn.pishow.tv
-AkhonKolkata.in               478 ok   server.playontv.in
+AkhonKolkata.in              1080 ok   server.playontv.in
 AnandaBarta.in                720 ok   account19.livebox.co.in
 AnandaTV.bd                     0 ok   app.ncare.live
 BHIChannel.in                 720 ok   server.livelegitpro.in
@@ -13,7 +13,7 @@ BTVNational.bd                720 kept streams.btvlive.gov.bd
 BTVNews.bd                    720 kept streams.btvlive.gov.bd
 BanglaJago.in                 720 ok   banglajagotv.livebox.co.in
 BanglaVision.bd                 0 ok   tvsen5.aynaott.com
-BoishakhiTV.bd                720 ok   boishakhi.sonarbanglatv.com
+BoishakhiTV.bd                720 kept boishakhi.sonarbanglatv.com
 CTVNAKDPlus.in                576 ok   cdn.pishow.tv
 CTVNAKDPlus.in               1080 ok   live.legitpro.co.in
 ChannelS.bd                     0 ok   app.ncare.live
@@ -26,7 +26,7 @@ DhoomMusic.in                 576 ok   cdn.pishow.tv
 DurontoTV.bd                    0 ok   tvsen6.aynaott.com
 EkusheyTV.bd                 1080 ok   ekusheyserver.com
 Enterr10Bangla.in               0 ok   amg01448-samsungin-enterr10bangla-samsungin-ad-gg.amagi.tv
-Enterr10Bangla.in             720 ok   live-bangla.akamaized.net
+Enterr10Bangla.in             480 ok   live-bangla.akamaized.net
 FriendsTV.in                 1080 ok   server.playontv.in
 GaziTV.bd                       0 ok   app.ncare.live
 GreenGoldTV.in               1080 ok   cc-szrmqvu8zkg16.akamaized.net
@@ -35,7 +35,7 @@ HeadlinesTripura.in           720 ok   distro.ottlive.co.in
 HighNews.in                   720 ok   highmedia.livebox.co.in
 KTVBangla.in                  720 ok   server.livelegitpro.in
 KTVBangla.in                 1080 ok   stream.ottlive.co.in
-KhushbooBangla.in             410 ok   tvsen6.aynaott.com
+KhushbooBangla.in               0 ok   tvsen6.aynaott.com
 KhushbooBangla.in             576 ok   cdn.pishow.tv
 KolkataTV.in                    0 ok   tvsen6.aynaott.com
 KolkataTV.in                  576 ok   cdn.pishow.tv
@@ -58,9 +58,9 @@ OnkarNews.in                 1080 ok   stream.ottlive.co.in
 OrangeBanglaTV.in             576 ok   cdn.pishow.tv
 RPlus.in                        0 ok   thelegitpro.in
 RPlus.in                     1080 ok   vglivessai.akamaized.net
-RPlusGold.in                  360 ok   vglivessai.akamaized.net
+RPlusGold.in                    0 ok   vglivessai.akamaized.net
 RPlusGold.in                  576 ok   cdn.pishow.tv
-RPlusGold.in                 1080 ok   stream.ottlive.co.in
+RPlusGold.in                  720 ok   stream.ottlive.co.in
 RPlusGold.in                 1080 ok   vglivessai.akamaized.net
 RTV.bd                          0 ok   tvsen5.aynaott.com
 RTV.bd                        720 ok   app24.jagobd.com.bd
@@ -71,8 +71,8 @@ RepublicBangla.in             576 ok   cdn.pishow.tv
 RongeenTV.in                  720 ok   server.thelegitpro.in
 RongeenTV.in                  720 ok   stream.ottlive.co.in
 RupashiBanglaTV.bd            720 ok   app24.jagobd.com.bd
+RupasiBangla.in                 0 ok   cdn.pishow.tv
 RupasiBangla.in                 0 ok   tvsen6.aynaott.com
-RupasiBangla.in               576 ok   cdn.pishow.tv
 SangeetBangla.in                0 ok   tvsen6.aynaott.com
 SangeetBangla.in              576 ok   cdn.pishow.tv
 SangsadTV.bd                  720 kept streams.btvlive.gov.bd
